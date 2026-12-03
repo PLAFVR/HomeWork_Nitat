@@ -1,7 +1,7 @@
 <nav x-data="{ mobileMenuIsOpen: false }" x-on:click.away="mobileMenuIsOpen = false" class="bg-blue-950 flex items-center justify-between border-b border-outline px-6 py-4 dark:border-outline-dark" aria-label="penguin ui menu">
     <!-- Brand Logo -->
     <a href="index.php" class="text-2xl font-bold text-on-surface-strong dark:text-on-surface-dark-strong">
-        <span class="text-cyan-200" >PORT<span class="text-white">FOLIO</span>
+        <span class="text-cyan-200" >MY<span class="text-white"> WEB</span>
         <!-- <img src="./your-logo.svg" alt="brand logo" class="w-10" /> -->
     </a>
     <!-- Desktop Menu -->

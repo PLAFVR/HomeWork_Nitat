@@ -183,7 +183,7 @@
 
   <script>
     document.getElementById('serviceForm').addEventListener('submit', function(event) {
-      event.preventDefault(); // ป้องกันการส่งฟอร์มอัตโนมัติ
+      event.preventDefault();
       
       let isValid = true;
 
